@@ -9,7 +9,7 @@ window.SITE = {
   initials: "AS",
   // Your name as it appears in author lists: it is put in bold automatically.
   me: "A. Sadikine",
-  siteUrl: "https://asadikine.github.io",
+  siteUrl: "https://aminesadikine.com",
 
   // Shown in the footer. Updated automatically from GitHub when the site is
   // online; this date is only the fallback.
