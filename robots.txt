@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://asadikine.github.io/sitemap.xml
+Sitemap: https://aminesadikine.com/sitemap.xml
